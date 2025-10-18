@@ -17,7 +17,7 @@ A full-stack web application that enables users to manage their Google Calendar 
 - Vite (build tool)
 - Tailwind CSS (styling)
 - Lucide React (icons)
-- MediaRecorder API (voice capture)
+
 
 **Backend**
 - Node.js + Express
